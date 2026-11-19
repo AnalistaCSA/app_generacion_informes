@@ -723,6 +723,8 @@ def generar_excel(seleccionados=None):
             insertar_imagen(novedades, item, "291_FOTO_NOVEDAD_3", "E4")
             insertar_imagen(novedades, item, "292_FOTO_NOVEDAD_4", "G4")
             insertar_imagen(novedades, item, "293_FOTO_NOVEDAD_5", "A22")
+            insertar_imagen(novedades, item, "298_FOTO_TEMPERATURA", "C22")
+            insertar_imagen(novedades, item, "299_FOTO_ETIQUETA_DE", "E22")
 
             if item.get("294_NOVEDADES_AMBIEN") == "OTRA":
                 novedades["E38"] = item.get("295_OTRA_OBSERVACION")

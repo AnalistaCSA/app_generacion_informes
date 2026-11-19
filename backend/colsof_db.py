@@ -587,16 +587,18 @@ def generar_excel(seleccionados=None):
             insertar_imagen(novedades, item, "175_NOVEDAD_1","A4")
             insertar_imagen(novedades, item, "176_NOVEDAD_2","C4")
             insertar_imagen(novedades, item, "177_NOVEDAD_3","E4")
+            insertar_imagen(novedades, item, "182_FOTO_TEMPERATURA","A22")
+            insertar_imagen(novedades, item, "183_FOTO_SELLO_DE_SE","C22")
 
             if item.get("178_NOVEDADES_AMBIEN") == "OTRA":
-                novedades["D21"] = item.get("179_OTRAS_NOVEDADES_")
+                novedades["D39"] = item.get("179_OTRAS_NOVEDADES_")
             else:
-                novedades["D21"] = item.get("178_NOVEDADES_AMBIEN")
+                novedades["D30"] = item.get("178_NOVEDADES_AMBIEN")
 
             if item.get("180_NOVEDADES_DE_UPS") == "OTRA":
-                novedades["D22"] = item.get("181_OTRAS_NOVEDADES_")
+                novedades["D40"] = item.get("181_OTRAS_NOVEDADES_")
             else:
-                novedades["D22"] = item.get("180_NOVEDADES_DE_UPS")
+                novedades["D40"] = item.get("180_NOVEDADES_DE_UPS")
 
             #Generacion de archivos
             sban = item.get("2_SBAN", "sin_sban")
