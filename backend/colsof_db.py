@@ -593,7 +593,7 @@ def generar_excel(seleccionados=None):
             if item.get("178_NOVEDADES_AMBIEN") == "OTRA":
                 novedades["D39"] = item.get("179_OTRAS_NOVEDADES_")
             else:
-                novedades["D30"] = item.get("178_NOVEDADES_AMBIEN")
+                novedades["D39"] = item.get("178_NOVEDADES_AMBIEN")
 
             if item.get("180_NOVEDADES_DE_UPS") == "OTRA":
                 novedades["D40"] = item.get("181_OTRAS_NOVEDADES_")
