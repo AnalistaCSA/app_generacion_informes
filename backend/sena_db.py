@@ -669,7 +669,7 @@ def generar_excel(seleccionados=None):
                 insertar_imagen(display_ups, item, "276_DISPLAY_DATOS_DE", "C22")
                 display_ups["E21"] = "Display Datos de Bypass Pantalla 4/5"
                 insertar_imagen(display_ups, item, "277_DISPLAY_DATOS_DE", "E22")
-                display_ups["G21"] = "Display Datos de Bypass Pantalla 4/5"
+                display_ups["G21"] = "Display Datos de Bypass Pantalla 5/5"
                 insertar_imagen(display_ups, item, "278_DISPLAY_DATOS_DE", "G22")
             else:
                 display_ups["C2"] = item.get("259_EL_DISPLAY_DE_QU")
@@ -679,15 +679,15 @@ def generar_excel(seleccionados=None):
                 insertar_imagen(display_ups, item, "262_FOTO_DISPLAY_CON", "C4")
                 display_ups["E3"] = "Visualizacion Display Tension Ac De Entrada"
                 insertar_imagen(display_ups, item, "263_VISUALIZACION_DI", "E4")
-                display_ups["G3"] = "Visualizacion Tension De Baterias En Flotacion"
+                display_ups["G3"] = "Visualizacion Display De Baterias En Flotacion"
                 insertar_imagen(display_ups, item, "264_VISUALIZACION_TE", "G4")
-                display_ups["A21"] = "Visualizacion Tension De Baterias En Flotacion"
+                display_ups["A21"] = "Visualizacion Display Tension Ac De Salida"
                 insertar_imagen(display_ups, item, "265_VISUALIZACION_DI", "A22")
                 display_ups["C21"] = "Visualizacion Display Frecuencia De Salida"
                 insertar_imagen(display_ups, item, "266_VISUALIZACION_DI", "C22")
-                display_ups["E21"] = "Visualizacion Display Frecuencia De Salida"
+                display_ups["E21"] = "Visualizacion Display Corriente De Salida"
                 insertar_imagen(display_ups, item, "267_VISUALIZACION_DI", "E22")
-                display_ups["G21"] = "Visualizacion Display Porcentaje De Carga"
+                display_ups["G21"] = "Visualizacion Tension Porcentaje De Carga"
                 insertar_imagen(display_ups, item, "268_VISUALIZACION_DI", "G22")
 
             if item.get("268_VISUALIZACION_DI") == "OTRA":
